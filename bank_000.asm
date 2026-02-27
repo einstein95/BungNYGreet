@@ -804,7 +804,7 @@ MainInit:
     ; Load additional tiles
     ld de, BungLogoGfx
     push de
-    ld a, 120                   ; tile count = 120
+    ld a, 128                   ; tile count = 128
     push af
     inc sp
     ld a, $00                   ; starting tile index

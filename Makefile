@@ -19,7 +19,7 @@ gfx/bung_logo.2bpp: RGBGFXFLAGS += -u -t gfx/bung_logo.tilemap -b 1
 	$(RGBGFX) --colors dmg $(RGBGFXFLAGS) -o $@ $<
 
 game.o: game.asm bank_*.asm $(IMAGEDEPS)
-	$(RGBASM) -o game.o -s all:game.state game.asm
+	$(RGBASM) -o game.o game.asm
 
 game.gb: game.o
 	$(RGBLINK) -d -n game.sym -m game.map -o $@ $<
